@@ -452,7 +452,7 @@ const pt = {
         story:
           "Desenvolvi a landing page completa da Auto Pintura Luizinho em 2026, do layout à publicação. O objetivo era simples e direto: transformar visitas locais em pedidos de orçamento. Optei por uma página estática em HTML5 semântico, CSS3 e Tailwind, sem framework, para garantir carregamento rápido mesmo em conexões móveis. A interatividade toda é em JavaScript puro, com animações de entrada por scroll usando IntersectionObserver e transições performáticas com requestAnimationFrame. O caminho de conversão passa pelo deep link do WhatsApp, que abre a conversa já pronta para o orçamento. Também cuidei do SEO, com meta tags descritivas, carregamento lazy de imagens e preconnect de fontes, e da acessibilidade, com atributos ARIA, contraste adequado e navegação por teclado.",
         period: "2026",
-        role: "Full Stack Solo",
+        role: "Frontend",
         teamSize: "Projeto individual para cliente",
         responsibilities: [
           "Desenvolvimento Completo: Layout, código e publicação da página",
@@ -483,7 +483,7 @@ const pt = {
         ],
         team: [
           {
-            role: "Desenvolvedor Full Stack Solo",
+            role: "Desenvolvedor Frontend",
             resp: "Desenvolvimento completo da landing page, do design e do código até SEO, acessibilidade e publicação",
           },
         ],
@@ -606,7 +606,7 @@ const pt = {
       },
       autopintura: {
         period: "2026",
-        title: "Desenvolvedor Full Stack",
+        title: "Desenvolvedor Frontend",
         org: "Auto Pintura Luizinho · Projeto individual para cliente",
         bullets: [
           "Landing page institucional para oficina automotiva, do layout à publicação",

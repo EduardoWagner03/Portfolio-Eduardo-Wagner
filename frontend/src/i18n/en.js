@@ -450,7 +450,7 @@ const en = {
         story:
           "I built the entire Auto Pintura Luizinho landing page in 2026, from layout to publishing. The goal was simple and direct: turn local visits into quote requests. I chose a static page in semantic HTML5, CSS3 and Tailwind, with no framework, so it loads fast even on mobile connections. All interactivity is plain JavaScript, with scroll-triggered entrance animations using IntersectionObserver and performant transitions through requestAnimationFrame. The conversion path runs through a WhatsApp deep link that opens the chat ready for a quote. I also handled SEO, with descriptive meta tags, lazy-loaded images and font preconnect, and accessibility, with ARIA attributes, adequate contrast and keyboard navigation.",
         period: "2026",
-        role: "Solo Full Stack",
+        role: "Frontend",
         teamSize: "Solo project for a client",
         responsibilities: [
           "Complete Development: Layout, code and publishing of the page",
@@ -481,7 +481,7 @@ const en = {
         ],
         team: [
           {
-            role: "Solo Full Stack Developer",
+            role: "Frontend Developer",
             resp: "Complete landing page development, from design and code through to SEO, accessibility and publishing",
           },
         ],
@@ -604,7 +604,7 @@ const en = {
       },
       autopintura: {
         period: "2026",
-        title: "Full Stack Developer",
+        title: "Front-end Developer",
         org: "Auto Pintura Luizinho · Solo project for a client",
         bullets: [
           "Institutional landing page for an auto body shop, from layout to publishing",
