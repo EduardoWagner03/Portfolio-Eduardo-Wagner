@@ -105,8 +105,10 @@ function ProjectCard({ project, onSelect }) {
               className="absolute inset-0 bg-grid-dark bg-grid-sm opacity-60"
             />
             {project.logo ? (
-              // Sem screenshot, mas com marca: a logo vira a capa.
-              <span className="absolute left-1/2 top-1/2 inline-flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl bg-white/95 p-3 shadow-glass ring-1 ring-white/40 transition duration-700 ease-smooth group-hover/card:scale-[1.06]">
+              // Sem screenshot, mas com marca: a logo vira a capa. O z-10
+              // põe o quadro acima dos véus de contraste do título, que
+              // deixavam o fundo branco cinza e a marca apagada.
+              <span className="absolute left-1/2 top-1/2 z-10 inline-flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl bg-white/95 p-3 shadow-glass ring-1 ring-white/40 transition duration-700 ease-smooth group-hover/card:scale-[1.06]">
                 <img
                   src={project.logo}
                   alt={copy.title}

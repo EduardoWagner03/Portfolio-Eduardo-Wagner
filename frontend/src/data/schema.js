@@ -10,7 +10,7 @@ export const personSchema = {
   email: "mailto:eduardogwagner2003@gmail.com",
   jobTitle: "Desenvolvedor Full Stack Pleno",
   description:
-    "Bacharel em Engenharia de Software com 4 anos de experiência prática em desenvolvimento Full Stack e foco em Front-end. Sócio-fundador e Engenheiro de Software da StreamDev.",
+    "Bacharel em Engenharia de Software e Desenvolvedor Full Stack, com 4 anos de experiência prática no front-end e no back-end. Sócio-fundador e Engenheiro de Software da StreamDev.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Irineópolis",

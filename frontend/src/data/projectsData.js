@@ -71,17 +71,33 @@ export const projects = [
     },
   },
   {
+    // MandeVim. O id segue "menudigital" só como chave interna do dicionário.
     id: "menudigital",
-    status: "wip",
-    // Sem imagens por decisão, não por pendência: o produto está em
-    // construção e qualquer captura envelheceria a cada mudança de tela.
-    // Cai na capa tipográfica gerada em CSS, que combina com o selo "wip".
-    cover: null,
+    status: "live",
+    // Prints do painel da loja de demonstração ("Restaurante Teste"), os
+    // mesmos usados no material de divulgação do MandeVim.
+    cover: "/images/MandeVim.webp",
+    // Só o símbolo (chapéu + MV), sem o nome escrito: no selo pequeno ao
+    // lado do título o texto do logotipo completo ficaria ilegível.
+    logo: "/images/logo-mandevim.svg",
     accent: "flux",
     featured: true,
-    link: null,
+    link: "https://mandevim.com.br/",
     repo: null,
-    gallery: [],
+    // Alinhado com `features`. "Emissão Fiscal Automatizada" e "Painel Super
+    // Admin" ainda não têm print, então ficam `null`. O pagamento é um
+    // recorte 16:10 da tela do celular, na escolha da forma de pagamento.
+    gallery: [
+      "/images/QRCodeMandeVim.webp",
+      "/images/PagamentoMandeVim.webp",
+      null,
+      "/images/MapaMandeVim.webp",
+      null,
+      "/images/CozinhaMandeVim.webp",
+      "/images/PDVMandeVim.webp",
+      "/images/ChatMandeVim.webp",
+      "/images/MesasMandeVim.webp",
+    ],
     team: [
       { name: "Eduardo Wagner", handle: "EduardoWagner03", self: true },
       { name: "Victor Bueno", handle: "VictorBueno011" },

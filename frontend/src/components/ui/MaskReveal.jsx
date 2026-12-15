@@ -48,7 +48,7 @@ export default function MaskReveal({
         {pieces.map((piece, index) => (
           <React.Fragment key={index}>
             {block ? <span className="block">{piece}</span> : piece}
-            {!block && index < pieces.length - 1 && " "}
+            {index < pieces.length - 1 && " "}
           </React.Fragment>
         ))}
       </span>
@@ -86,7 +86,10 @@ export default function MaskReveal({
               {piece}
             </motion.span>
           </span>
-          {!block && index < pieces.length - 1 && " "}
+          {/* Também entre linhas em bloco: o espaço não aparece na tela, mas
+              mantém "Gregório Wagner" separado no texto lido por buscadores,
+              leitores de tela e na cópia. */}
+          {index < pieces.length - 1 && " "}
         </React.Fragment>
       ))}
     </motion.span>

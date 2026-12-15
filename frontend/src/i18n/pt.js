@@ -42,7 +42,7 @@ const pt = {
     subtitle:
       "Desenvolvedor Full Stack Pleno · React, Next.js e TypeScript",
     description:
-      "Bacharel em Engenharia de Software com 4 anos de experiência prática em desenvolvimento Full Stack e foco em Front-end. Trabalho com o ecossistema JavaScript moderno (React, Next.js e TypeScript) para criar interfaces de alta performance e escaláveis, cobrindo todo o ciclo do software: da arquitetura à operação em produção, com Node.js, PostgreSQL, Supabase, Redis e Google Cloud, em arquiteturas SaaS multi-tenant.",
+      "Bacharel em Engenharia de Software e Desenvolvedor Full Stack, com 4 anos de experiência prática no front-end e no back-end. Trabalho com o ecossistema JavaScript moderno (React, Next.js e TypeScript) para criar interfaces de alta performance e escaláveis, cobrindo todo o ciclo do software: da arquitetura à operação em produção, com Node.js, PostgreSQL, Supabase, Redis e Google Cloud, em arquiteturas SaaS multi-tenant.",
     primaryCta: "Ver Projetos",
     secondaryCta: "Entre em Contato",
     scroll: "Role para explorar",
@@ -80,7 +80,7 @@ const pt = {
       "Desenvolvedor apaixonado por criar soluções que fazem a diferença",
     introTitle: "Olá! Eu sou Eduardo",
     introText:
-      "Desenvolvedor de 23 anos, de Irineópolis (SC), bacharel em Engenharia de Software. Minha jornada na programação começou pela curiosidade de entender como as tecnologias funcionam. Hoje, quatro anos depois, transformo requisitos de negócio em sistemas robustos para web e desktop, com foco em código limpo, escalabilidade e entrega contínua de valor.",
+      "Desenvolvedor de Irineópolis (SC) e bacharel em Engenharia de Software. Minha jornada na programação começou pela curiosidade de entender como as tecnologias funcionam. Hoje, quatro anos depois, transformo requisitos de negócio em sistemas robustos para web e desktop, com foco em código limpo, escalabilidade e entrega contínua de valor.",
     courseLogoAlt:
       "Logo oficial do curso de Engenharia de Software da UGV",
     education: {
@@ -95,7 +95,7 @@ const pt = {
     graduationCaption:
       "Colação de grau em Engenharia de Software · UGV, março de 2026",
     facts: [
-      { label: "Idade", value: "23 anos" },
+      { label: "Atuação", value: "Full Stack" },
       { label: "Local", value: "Irineópolis, SC" },
       { label: "Formação", value: "Bacharel em Eng. de Software" },
       { label: "Experiência", value: "4 anos" },
@@ -107,7 +107,7 @@ const pt = {
       },
       {
         title: "StreamDev - Software House",
-        text: "Como sócio-fundador da StreamDev, respondo pela liderança técnica e pela gestão de projetos, com foco em soluções escaláveis e arquitetura de sistemas modernos. É onde reúno o stack que domino (React, Next.js, TypeScript, Node.js e Supabase) para tirar produtos do papel e levá-los até a operação real do cliente, como o Bloco3D, e-commerce do mercado de tecnologia 3D, e um SaaS multi-tenant de cardápio digital com lojas em operação comercial.",
+        text: "Como sócio-fundador da StreamDev, respondo pela liderança técnica e pela gestão de projetos, com foco em soluções escaláveis e arquitetura de sistemas modernos. É onde reúno o stack que domino (React, Next.js, TypeScript, Node.js e Supabase) para tirar produtos do papel e levá-los até a operação real do cliente, como o Bloco3D, e-commerce do mercado de tecnologia 3D, e o MandeVim, SaaS multi-tenant de cardápio digital com lojas em operação comercial.",
       },
       {
         title: "Liderança e Trabalho em Equipe",
@@ -236,12 +236,12 @@ const pt = {
         ],
       },
       menudigital: {
-        title: "SaaS de Cardápio Digital",
-        subtitle: "SaaS em Desenvolvimento",
+        title: "MandeVim",
+        subtitle: "SaaS em Operação",
         description:
-          "SaaS multi-tenant de cardápio digital e gestão para restaurantes e delivery, em desenvolvimento ativo e já com lojas em operação comercial. Cobre o fluxo completo do pedido, da navegação do cliente por link ou QR Code até pagamento, emissão fiscal e acompanhamento em tempo real, além do painel do lojista e do Super Admin da plataforma.",
+          "SaaS multi-tenant de cardápio digital e gestão para restaurantes e delivery, com lojas em operação comercial. Cobre o fluxo completo do pedido, da navegação do cliente por link ou QR Code até pagamento, emissão fiscal e acompanhamento em tempo real, além do painel do lojista e do Super Admin da plataforma.",
         story:
-          "É a plataforma SaaS de cardápio digital que desenvolvo na StreamDev, ainda em desenvolvimento ativo e já com lojas rodando em operação comercial. A arquitetura é multi-tenant, com isolamento de dados entre lojas e controle de acesso aplicado em cada camada. O cliente final navega pelo cardápio via link ou QR Code, paga e acompanha o pedido em tempo real com Socket.IO. Do lado financeiro e fiscal, integrei o Mercado Pago com split de pagamentos entre loja e plataforma, comissões e assinaturas recorrentes, o Focus NFe para emissão automatizada de NFC-e com envio por e-mail e o Asaas para as NFS-e da própria StreamDev. A comunicação com o cliente acontece por WhatsApp via Evolution API e notificações Web Push. Também desenvolvi o painel Super Admin, que cuida de lojas, planos, assinaturas, billing, onboarding, suporte e monitoramento da saúde da plataforma. Tudo em um monorepo com npm workspaces e CI/CD via GitHub Actions, com staging e produção separados.",
+          "O MandeVim é a plataforma SaaS de cardápio digital que desenvolvo na StreamDev, com lojas rodando em operação comercial e evolução contínua. A arquitetura é multi-tenant, com isolamento de dados entre lojas e controle de acesso aplicado em cada camada. O cliente final navega pelo cardápio via link ou QR Code, paga e acompanha o pedido em tempo real com Socket.IO. Do lado financeiro e fiscal, integrei o Mercado Pago com split de pagamentos entre loja e plataforma, comissões e assinaturas recorrentes, o Focus NFe para emissão automatizada de NFC-e com envio por e-mail e o Asaas para as NFS-e da própria StreamDev. A comunicação com o cliente acontece por WhatsApp via Evolution API e notificações Web Push. Também desenvolvi o painel Super Admin, que cuida de lojas, planos, assinaturas, billing, onboarding, suporte e monitoramento da saúde da plataforma. Tudo em um monorepo com npm workspaces e CI/CD via GitHub Actions, com staging e produção separados.",
         period: "Jan/2026 - Presente",
         role: "Arquitetura & Full Stack",
         teamSize: "Dupla · Liderança técnica",
@@ -277,6 +277,22 @@ const pt = {
           {
             title: "Painel Super Admin",
             desc: "Gestão de lojas, planos, assinaturas, billing, onboarding, suporte e monitoramento da saúde da plataforma.",
+          },
+          {
+            title: "Cozinha em Tempo Real (KDS)",
+            desc: "Tela da cozinha com os pedidos em colunas de aguardando, em preparo e prontos, cronômetro por pedido e filtro por delivery, mesa e balcão.",
+          },
+          {
+            title: "PDV de Balcão",
+            desc: "Ponto de venda com busca por nome ou código de barras, pedido para mesa, balcão ou entrega e pagamento em dinheiro, cartão ou Pix.",
+          },
+          {
+            title: "Chat com o Cliente",
+            desc: "Conversa ligada a cada pedido, com o status da entrega visível para a loja enquanto responde o cliente.",
+          },
+          {
+            title: "Gestão de Mesas e Salão",
+            desc: "Ocupação, reservas, conta pedida e faturamento aberto por mesa, com tempo médio de permanência em tempo real.",
           },
         ],
         team: [
@@ -339,12 +355,12 @@ const pt = {
         ],
       },
       tonnertrack: {
-        title: "TonnerTrack",
+        title: "TonerTrack",
         subtitle: "Sistema Finalizado",
         description:
-          "Sistema desenvolvido para automatizar o controle de suprimentos de impressão em instituições de ensino, reduzindo desperdícios e fornecendo relatórios completos. O TonnerTrack facilita a gestão de impressoras e toners, trazendo mais eficiência e organização para o ambiente escolar.",
+          "Sistema desenvolvido para automatizar o controle de suprimentos de impressão em instituições de ensino, reduzindo desperdícios e fornecendo relatórios completos. O TonerTrack facilita a gestão de impressoras e toners, trazendo mais eficiência e organização para o ambiente escolar.",
         story:
-          "O TonnerTrack foi um projeto de Extensão Acadêmica iniciado em fevereiro de 2025 e finalizado em junho de 2025, realizado em uma escola pública. O sistema surgiu da necessidade real de controlar o uso de impressoras e toners, automatizando registros, gerando relatórios detalhados e reduzindo desperdícios. O projeto conta com interface intuitiva e recursos inteligentes, contribuindo para a melhoria da gestão de suprimentos e sendo implementado com sucesso na instituição.",
+          "O TonerTrack foi um projeto de Extensão Acadêmica iniciado em fevereiro de 2025 e finalizado em junho de 2025, realizado em uma escola pública. O sistema surgiu da necessidade real de controlar o uso de impressoras e toners, automatizando registros, gerando relatórios detalhados e reduzindo desperdícios. O projeto conta com interface intuitiva e recursos inteligentes, contribuindo para a melhoria da gestão de suprimentos e sendo implementado com sucesso na instituição.",
         period: "Fev/2025 - Jun/2025",
         role: "Full Stack Solo",
         teamSize: "Projeto individual",
@@ -385,7 +401,7 @@ const pt = {
         story:
           "O ThermalTech foi desenvolvido em dupla como projeto acadêmico da faculdade, com início em 2023 e conclusão em 2025. O objetivo era criar um sistema robusto para monitoramento e automação de ambientes industriais, integrando sensores IoT, dashboards, relatórios e comunicação entre equipes. O resultado entregue reúne monitoramento em tempo real via MQTT, gestão de chamados, chat integrado e uma camada de segurança com middleware de auditoria e detecção de ameaças.",
         period: "2023 - 2025",
-        role: "Frontend & Security",
+        role: "Frontend",
         teamSize: "Dupla",
         responsibilities: [
           "Frontend Completo: Desenvolvimento de toda interface do sistema",
@@ -412,7 +428,7 @@ const pt = {
         ],
         team: [
           {
-            role: "Frontend & Security Developer",
+            role: "Frontend Developer",
             resp: "Frontend completo, sistema de segurança avançado, middleware de auditoria, detecção de ameaças",
           },
           {
@@ -437,7 +453,7 @@ const pt = {
           "Desenvolvi a landing page completa da Auto Pintura Luizinho em 2026, do layout à publicação. O objetivo era simples e direto: transformar visitas locais em pedidos de orçamento. Optei por uma página estática em HTML5 semântico, CSS3 e Tailwind, sem framework, para garantir carregamento rápido mesmo em conexões móveis. A interatividade toda é em JavaScript puro, com animações de entrada por scroll usando IntersectionObserver e transições performáticas com requestAnimationFrame. O caminho de conversão passa pelo deep link do WhatsApp, que abre a conversa já pronta para o orçamento. Também cuidei do SEO, com meta tags descritivas, carregamento lazy de imagens e preconnect de fontes, e da acessibilidade, com atributos ARIA, contraste adequado e navegação por teclado.",
         period: "2026",
         role: "Full Stack Solo",
-        teamSize: "Projeto individual",
+        teamSize: "Projeto individual para cliente",
         responsibilities: [
           "Desenvolvimento Completo: Layout, código e publicação da página",
           "Identidade Visual: Design customizado e orientado à conversão",
@@ -539,12 +555,12 @@ const pt = {
       },
       thermal: {
         period: "2023 - 2025",
-        title: "Desenvolvedor IoT",
+        title: "Desenvolvedor Frontend",
         org: "Projeto ThermalTech · Faculdade",
         bullets: [
           "Projeto acadêmico em dupla, do início em 2023 à conclusão em 2025",
           "Monitoramento térmico em tempo real com sensores e MQTT",
-          "Backend com Node.js e dashboard interativo",
+          "Frontend completo e dashboard interativo",
           "Middleware de auditoria e detecção de ameaças",
         ],
       },
@@ -553,11 +569,9 @@ const pt = {
         title: "Co-Líder Técnico e Líder de Frontend",
         org: "Projeto FlowTime",
         bullets: [
-          "Sistema de gestão sob medida para uma clínica de podologia",
+          "Sistema de gestão sob medida para uma clínica de podologia, em operação comercial",
           "Defendido como TCC na UGV, aprovado com nota máxima 10",
-          "Modelagem UML/DER e prototipagem no Figma",
-          "Frontend (HTML, CSS, JS), backend com Node.js/Firebase",
-          "Desktop com Electron.js, entregue em operação comercial",
+          "Modelagem UML/DER, prototipagem no Figma e frontend completo",
         ],
       },
       tonner: {
@@ -585,49 +599,18 @@ const pt = {
         title: "Engenheiro de Software e Sócio-Fundador",
         org: "StreamDev - Software House",
         bullets: [
-          "Liderança técnica e gestão de projetos em software house própria",
-          "Arquitetura do Bloco3D, e-commerce do mercado de tecnologia 3D",
-          "Next.js 15 e React sobre backend headless com Medusa v2 e Supabase",
-          "Infraestrutura serverless no Google Cloud Run, com Docker e CI/CD",
-          "Webhooks assíncronos com Pub/Sub e Redis, evitando pagamento duplicado",
-          "Integrações com Bling (ERP), Mercado Pago e Melhor Envio, sob a LGPD",
-        ],
-      },
-      bloco3d: {
-        period: "2026 - Presente",
-        title: "Arquitetura e Full Stack",
-        org: "Bloco3D - E-commerce da StreamDev",
-        bullets: [
-          "E-commerce especializado no mercado de tecnologia 3D",
-          "Next.js 15 e React sobre backend headless com Medusa v2 e Supabase",
-          "Infraestrutura serverless no Cloud Run, com Docker e CI/CD via Cloud Build",
-          "Webhooks assíncronos com Pub/Sub e Redis, sem processamento duplicado",
-          "Mercado Pago, Bling ERP via OAuth2 e Melhor Envio/Jadlog",
-          "2FA, validação de webhooks, logs de auditoria e testes em Jest no CI",
-        ],
-      },
-      menudigital: {
-        period: "2026 - Presente",
-        title: "Arquitetura e Full Stack",
-        org: "SaaS de Cardápio Digital, da StreamDev",
-        bullets: [
-          "SaaS multi-tenant de cardápio digital com lojas em operação comercial",
-          "React 19, React Router 7, Tailwind CSS, Node.js e PostgreSQL",
-          "Mercado Pago com split, Focus NFe para NFC-e e Asaas para NFS-e",
-          "WhatsApp via Evolution API, Web Push e tempo real com Socket.IO",
-          "Painel Super Admin de lojas, planos, billing e saúde da plataforma",
-          "Monorepo com npm workspaces e CI/CD via GitHub Actions",
+          "Liderança técnica e gestão de projetos na software house que fundei",
+          "MandeVim: SaaS multi-tenant de cardápio digital, com lojas em operação comercial",
+          "Bloco3D: e-commerce do mercado de tecnologia 3D, da arquitetura à produção",
         ],
       },
       autopintura: {
         period: "2026",
         title: "Desenvolvedor Full Stack",
-        org: "Auto Pintura Luizinho - Cliente",
+        org: "Auto Pintura Luizinho · Projeto individual para cliente",
         bullets: [
-          "Landing page institucional one-page para oficina automotiva",
-          "HTML5 semântico, CSS3 e Tailwind CSS com design mobile-first",
-          "Interatividade em JavaScript puro, sem dependência de framework",
-          "Integração com WhatsApp, Google Maps e Instagram, com foco em orçamentos",
+          "Landing page institucional para oficina automotiva, do layout à publicação",
+          "Foco em conversão, com pedido de orçamento direto pelo WhatsApp",
         ],
       },
     },
