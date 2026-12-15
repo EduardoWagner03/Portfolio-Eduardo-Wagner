@@ -237,12 +237,12 @@ const pt = {
       },
       menudigital: {
         title: "MandeVim",
-        subtitle: "SaaS em Operação",
+        subtitle: "SaaS Finalizado e em Operação",
         description:
-          "SaaS multi-tenant de cardápio digital e gestão para restaurantes e delivery, com lojas em operação comercial. Cobre o fluxo completo do pedido, da navegação do cliente por link ou QR Code até pagamento, emissão fiscal e acompanhamento em tempo real, além do painel do lojista e do Super Admin da plataforma.",
+          "SaaS multi-tenant de cardápio digital e gestão para restaurantes e delivery, finalizado em dezembro de 2026 e com lojas em operação comercial. Cobre o fluxo completo do pedido, da navegação do cliente por link ou QR Code até pagamento, emissão fiscal e acompanhamento em tempo real, além do painel do lojista e do Super Admin da plataforma.",
         story:
-          "O MandeVim é a plataforma SaaS de cardápio digital que desenvolvo na StreamDev, com lojas rodando em operação comercial e evolução contínua. A arquitetura é multi-tenant, com isolamento de dados entre lojas e controle de acesso aplicado em cada camada. O cliente final navega pelo cardápio via link ou QR Code, paga e acompanha o pedido em tempo real com Socket.IO. Do lado financeiro e fiscal, integrei o Mercado Pago com split de pagamentos entre loja e plataforma, comissões e assinaturas recorrentes, o Focus NFe para emissão automatizada de NFC-e com envio por e-mail e o Asaas para as NFS-e da própria StreamDev. A comunicação com o cliente acontece por WhatsApp via Evolution API e notificações Web Push. Também desenvolvi o painel Super Admin, que cuida de lojas, planos, assinaturas, billing, onboarding, suporte e monitoramento da saúde da plataforma. Tudo em um monorepo com npm workspaces e CI/CD via GitHub Actions, com staging e produção separados.",
-        period: "Jan/2026 - Presente",
+          "O MandeVim é a plataforma SaaS de cardápio digital que desenvolvi na StreamDev de janeiro a dezembro de 2026. Está finalizado e com lojas rodando em operação comercial. A arquitetura é multi-tenant, com isolamento de dados entre lojas e controle de acesso aplicado em cada camada. O cliente final navega pelo cardápio via link ou QR Code, paga e acompanha o pedido em tempo real com Socket.IO. Do lado financeiro e fiscal, integrei o Mercado Pago com split de pagamentos entre loja e plataforma, comissões e assinaturas recorrentes, o Focus NFe para emissão automatizada de NFC-e com envio por e-mail e o Asaas para as NFS-e da própria StreamDev. A comunicação com o cliente acontece por WhatsApp via Evolution API e notificações Web Push. Também desenvolvi o painel Super Admin, que cuida de lojas, planos, assinaturas, billing, onboarding, suporte e monitoramento da saúde da plataforma. Tudo em um monorepo com npm workspaces e CI/CD via GitHub Actions, com staging e produção separados.",
+        period: "Jan/2026 - Dez/2026",
         role: "Arquitetura & Full Stack",
         teamSize: "Dupla · Liderança técnica",
         responsibilities: [
@@ -600,7 +600,7 @@ const pt = {
         org: "StreamDev - Software House",
         bullets: [
           "Liderança técnica e gestão de projetos na software house que fundei",
-          "MandeVim: SaaS multi-tenant de cardápio digital, com lojas em operação comercial",
+          "MandeVim: SaaS multi-tenant de cardápio digital, finalizado em dez/2026 e em operação comercial",
           "Bloco3D: e-commerce do mercado de tecnologia 3D, da arquitetura à produção",
         ],
       },

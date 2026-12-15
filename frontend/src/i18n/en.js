@@ -235,12 +235,12 @@ const en = {
       },
       menudigital: {
         title: "MandeVim",
-        subtitle: "SaaS in Operation",
+        subtitle: "Completed and in Operation",
         description:
-          "A multi-tenant SaaS for digital menus and restaurant management, running commercially in several stores. It covers the full order flow, from the customer browsing via link or QR Code through payment, tax invoicing and real-time tracking, plus the store owner panel and the platform's Super Admin.",
+          "A multi-tenant SaaS for digital menus and restaurant management, completed in December 2026 and running commercially in several stores. It covers the full order flow, from the customer browsing via link or QR Code through payment, tax invoicing and real-time tracking, plus the store owner panel and the platform's Super Admin.",
         story:
-          "MandeVim is the digital-menu SaaS platform I build at StreamDev, serving stores in commercial operation and evolving continuously. The architecture is multi-tenant, with data isolation between stores and access control applied at every layer. End customers browse the menu via link or QR Code, pay and follow the order in real time with Socket.IO. On the financial and tax side, I integrated Mercado Pago with payment splitting between store and platform, commissions and recurring subscriptions, Focus NFe for automated NFC-e issuing with email delivery, and Asaas for StreamDev's own service invoices. Customer communication runs through WhatsApp via the Evolution API plus Web Push notifications. I also built the Super Admin panel, covering stores, plans, subscriptions, billing, onboarding, support and platform health monitoring. Everything lives in a monorepo with npm workspaces and CI/CD through GitHub Actions, with separate staging and production environments.",
-        period: "Jan/2026 - Present",
+          "MandeVim is the digital-menu SaaS platform I built at StreamDev from January to December 2026. It is completed and serving stores in commercial operation. The architecture is multi-tenant, with data isolation between stores and access control applied at every layer. End customers browse the menu via link or QR Code, pay and follow the order in real time with Socket.IO. On the financial and tax side, I integrated Mercado Pago with payment splitting between store and platform, commissions and recurring subscriptions, Focus NFe for automated NFC-e issuing with email delivery, and Asaas for StreamDev's own service invoices. Customer communication runs through WhatsApp via the Evolution API plus Web Push notifications. I also built the Super Admin panel, covering stores, plans, subscriptions, billing, onboarding, support and platform health monitoring. Everything lives in a monorepo with npm workspaces and CI/CD through GitHub Actions, with separate staging and production environments.",
+        period: "Jan/2026 - Dec/2026",
         role: "Architecture & Full Stack",
         teamSize: "Pair · Technical lead",
         responsibilities: [
@@ -598,7 +598,7 @@ const en = {
         org: "StreamDev - Software House",
         bullets: [
           "Technical leadership and project management at the software house I co-founded",
-          "MandeVim: multi-tenant digital-menu SaaS, with stores running commercially",
+          "MandeVim: multi-tenant digital-menu SaaS, completed in Dec/2026 and running commercially",
           "Bloco3D: e-commerce for the 3D technology market, from architecture to production",
         ],
       },
